@@ -56,6 +56,8 @@ Each quickstart is self-contained and can be run independently:
 
 ---
 
+- [Route support tickets when an inspection is unavailable](Guardrails/support-ticket-inspection) with a CrewAI Flow and offline replay.
+
 ## Support
 
 - **Documentation**: [CrewAI Official Docs](https://docs.crewai.com/)

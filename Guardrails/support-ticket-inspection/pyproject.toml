@@ -1,0 +1,8 @@
+[project]
+name = "support-ticket-inspection"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "crewai==1.15.52",
+    "little-canary==0.5.2",
+]
