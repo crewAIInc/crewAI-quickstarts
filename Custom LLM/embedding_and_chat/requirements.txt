@@ -1,0 +1,4 @@
+crewai==1.15.55
+httpx==0.28.1
+numpy==2.5.5
+openai==2.54.0
